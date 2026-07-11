@@ -1,0 +1,353 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html{
+    scroll-behavior:smooth;
+}
+body{
+    font-family:'Poppins',sans-serif;
+    background:black;
+    color:white;
+    overflow-x:hidden;
+    transition:0.5s;
+}
+.loader{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+    background:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+.loader h1{
+    color:#e50914;
+    font-size:5rem;
+    letter-spacing:5px;
+    animation:pulse 1s infinite;
+}
+@keyframes pulse{
+    0%{
+        opacity:0.5;
+    }
+    50%{
+        opacity:1;
+    }
+    100%{
+        opacity:0.5;
+    }
+}
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    z-index:1000;
+    transition:0.4s;
+}
+.logo{
+    color:#e50914;
+    font-size:2rem;
+    font-weight:700;
+    letter-spacing:2px;
+}
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.menu-icon{
+    display:none;
+    font-size:2rem;
+    cursor:pointer;
+}
+#searchInput{
+    padding:10px 15px;
+    border:none;
+    outline:none;
+    border-radius:5px;
+    width:220px;
+}
+nav button,
+.email-box button,
+#closePopup,
+.slider-buttons button{
+    padding:10px 20px;
+    background:#e50914;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+nav button:hover,
+.email-box button:hover,
+#closePopup:hover,
+.slider-buttons button:hover{
+    background:#ff1e2d;
+}
+.hero{
+    position:relative;
+    height:100vh;
+    background-image:
+            linear-gradient(
+                    rgba(0,0,0,0.7),
+                    rgba(0,0,0,0.7)
+            ),
+            url("images/bg.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    overflow:hidden;
+}
+.bg-video{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.65);
+    z-index:-1;
+}
+.hero-content{
+    position:relative;
+    z-index:5;
+    max-width:800px;
+    padding:20px;
+}
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+.hero-content p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+.email-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+.email-box input{
+    width:350px;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:5px;
+    font-size:1rem;
+}
+.email-box button{
+    padding:15px 25px;
+    font-size:1rem;
+}
+.movies-section{
+    padding:80px 60px;
+}
+.movies-section h2{
+    margin-bottom:20px;
+    font-size:2rem;
+}
+.slider-buttons{
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+    margin-bottom:20px;
+}
+.movies-container{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+}
+.movies-container::-webkit-scrollbar{
+    display:none;
+}
+.movie-card{
+    min-width:240px;
+    transition:0.4s;
+    cursor:pointer;
+}
+.movie-card img{
+    width:100%;
+    border-radius:10px;
+}
+.movie-card h3{
+    margin-top:10px;
+    text-align:center;
+    font-size:1rem;
+}
+.movie-card:hover{
+    transform:scale(1.08);
+}
+.features{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:80px 60px;
+}
+.feature-box{
+    background:#111;
+    padding:30px;
+    border-radius:10px;
+    transition:0.3s;
+}
+.feature-box:hover{
+    transform:translateY(-5px);
+}
+.feature-box h3{
+    color:#e50914;
+    margin-bottom:15px;
+}
+.faq{
+    padding:80px 60px;
+}
+.faq h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:2.5rem;
+}
+.faq-item{
+    margin-bottom:15px;
+}
+.faq-question{
+    width:100%;
+    padding:20px;
+    background:#303030;
+    color:white;
+    border:none;
+    text-align:left;
+    cursor:pointer;
+    font-size:1.1rem;
+}
+.faq-answer{
+    background:#444;
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.4s ease;
+}
+.faq-answer p{
+    padding:20px;
+}
+.trailer-popup{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+    background:rgba(0,0,0,0.95);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    z-index:9999;
+}
+.trailer-popup iframe{
+    width:80%;
+    height:500px;
+    border:none;
+}
+footer{
+    text-align:center;
+
+    padding:25px;
+
+    background:#111;
+
+    margin-top:40px;
+}
+::-webkit-scrollbar{
+    width:10px;
+}
+::-webkit-scrollbar-track{
+    background:black;
+}
+::-webkit-scrollbar-thumb{
+    background:#e50914;
+    border-radius:10px;
+}
+.light-mode{
+    background:white;
+    color:black;
+}
+.light-mode nav{
+    background:white;
+}
+.light-mode .feature-box{
+    background:#f1f1f1;
+}
+.light-mode .faq-question{
+    background:#ddd;
+    color:black;
+}
+.light-mode .faq-answer{
+    background:#eee;
+    color:black;
+}
+@media(max-width:768px){
+    nav{
+        padding:20px;
+    }
+    .menu-icon{
+        display:block;
+    }
+    .nav-right{
+        position:absolute;
+        top:80px;
+        right:20px;
+        background:black;
+        padding:20px;
+        border-radius:10px;
+        flex-direction:column;
+        display:none;
+    }
+    .nav-right.active{
+        display:flex;
+    }
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+    .hero-content p{
+        font-size:1rem;
+    }
+    .movies-section,
+    .features,
+    .faq{
+        padding:50px 20px;
+    }
+    .email-box input{
+        width:100%;
+    }
+
+    .movie-card{
+        min-width:180px;
+    }
+
+    .trailer-popup iframe{
+        width:95%;
+        height:250px;
+    }
+}

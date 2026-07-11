@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+<div class="loader">
+    <h1>NETFLIX</h1>
+</div>
+<nav id="navbar">
+    <div class="logo">
+        NETFLIX
+    </div>
+    <div class="menu-icon" id="menuIcon">
+        ☰
+    </div>
+    <div class="nav-right" id="navRight">
+        <input type="text"
+               id="searchInput"
+               placeholder="Search movies">
+        <button id="themeBtn">
+            Theme
+        </button>
+        <button id="signInBtn">
+            Sign In
+        </button>
+    </div>
+</nav>
+<section class="hero">
+    <video autoplay
+           muted
+           loop
+           playsinline
+           class="bg-video">
+        <source src="videos/bg-video.mp4"
+                type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>
+            Unlimited movies, TV shows and more.
+        </h1>
+        <h3>
+            Starts at ₹149. Cancel anytime.
+        </h3>
+        <p>
+            Ready to watch?
+            Enter your email to create
+            or restart your membership.
+        </p>
+        <div class="email-box">
+            <input type="email"
+                   id="emailInput"
+                   placeholder="Email address">
+            <button id="getStartedBtn">
+                Get Started >
+            </button>
+        </div>
+    </div>
+</section>
+<section class="movies-section">
+    <h2>Trending Now</h2>
+    <div class="slider-buttons">
+        <button id="leftBtn">
+            &#10094;
+        </button>
+        <button id="rightBtn">
+            &#10095;
+        </button>
+    </div>
+    <div class="movies-container">
+        <div class="movie-card">
+            <img src="images/movie1.jpg"
+                 alt="Movie 1">
+            <h3>THE CRASH</h3>
+        </div>
+        <div class="movie-card">
+            <img src="images/movie2.jpg"
+                 alt="Movie 2">
+            <h3>SWAPPED</h3>
+        </div>
+        <div class="movie-card">
+            <img src="images/movie3.jpg"
+                 alt="Movie 3">
+            <h3>LADIES FIRST</h3>
+        </div>
+        <div class="movie-card">
+            <img src="images/movie4.jpg"
+                 alt="Movie 4">
+            <h3>GOAT</h3>
+        </div>
+        <div class="movie-card">
+            <img src="images/movie5.jpg"
+                 alt="Movie 5">
+            <h3>REMARKABLY BRIGHT CREATURES</h3>
+        </div>
+        <div class="movie-card">
+            <img src="images/movie6.jpg"
+                 alt="Movie 6">
+            <h3>APEX</h3>
+        </div>
+    </div>
+</section>
+<section class="features">
+    <div class="feature-box">
+        <h3>Enjoy on your TV</h3>
+        <p>
+            Watch on Smart TVs,
+            Playstation, Xbox and more.
+        </p>
+    </div>
+    <div class="feature-box">
+        <h3>Download your shows</h3>
+        <p>
+            Save your favourites
+            and watch offline.
+        </p>
+    </div>
+    <div class="feature-box">
+        <h3>Watch Everywhere</h3>
+        <p>
+            Stream unlimited movies
+            and TV shows.
+        </p>
+    </div>
+</section>
+<section class="faq">
+    <h2>
+        Frequently Asked Questions
+    </h2>
+    <div class="faq-item">
+        <button class="faq-question">
+            What is Netflix?
+        </button>
+        <div class="faq-answer">
+            <p>
+                Netflix is a streaming platform
+                where users can watch movies
+                and TV shows online.
+            </p>
+        </div>
+    </div>
+    <div class="faq-item">
+        <button class="faq-question">
+            How much does Netflix cost?
+        </button>
+        <div class="faq-answer">
+            <p>
+                Plans vary according to
+                region and features.
+            </p>
+        </div>
+    </div>
+    <div class="faq-item">
+        <button class="faq-question">
+            Where can I watch?
+        </button>
+        <div class="faq-answer">
+            <p>
+                Watch on mobile,
+                TV, tablet and laptop.
+            </p>
+        </div>
+    </div>
+</section>
+<div class="trailer-popup" id="popup">
+    <iframe id="trailer"
+            src="https://www.youtube.com/embed/TcMBFSGVi1c"
+            title="Movie Trailer"
+            allowfullscreen>
+    </iframe>
+    <button id="closePopup">
+        Close
+    </button>
+</div>
+<footer>
+    <p>
+        Netflix Clone © 2026 |
+        Created by Sibi Varshan
+    </p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
